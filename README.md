@@ -47,8 +47,6 @@
 
 #### **Backend & Databases**
 <p align="left">
-  //<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  //<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -62,8 +60,6 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  //<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-  //<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
 </p>
 
 ---
@@ -71,7 +67,7 @@
 ###  Connect With Me
 
 -  **Portfolio Website:** [jvke-dev.vercel.app]([https://jvke-dev.vercel.app](https://mpdev-portfolio-smoky.vercel.app)
-//-  **LinkedIn:** [linkedin.com/in/pisal-mony-42b244415](https://www.linkedin.com/in/pisal-mony-42b244415)
+-  **LinkedIn:** [linkedin.com/in/pisal-mony-42b244415](https://www.linkedin.com/in/pisal-mony-42b244415)
 -  **GitHub:** [@mpdev-work](https://github.com/mpdev-work)
 -  **Email:** [pisalmony.work@gmail.com](mailto:pisalmony.work@gmail.com)
 
