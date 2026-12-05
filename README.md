@@ -1,17 +1,17 @@
 # Hey there, I'm Pisal!
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31,41&height=180&section=header&text=FULLSTACK%20DEVELOPER&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Royal%20University%20of%20Phnom%20Penh&descAlignY=62&descAlign=50" alt="Jvke Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31,41&height=180&section=header&text=JONIOR%20FULLSTACK%20DEVELOPER&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Jonior%20FullStack%20Web%20Developer%20%7C%20Royal%20University%20of%20Phnom%20Penh&descAlignY=62&descAlign=50" alt="Jvke Banner" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://mpdev-portfolio-smoky.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-jvke--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-mpdev--portfolio--smoky.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
   <a href="mailto:pisalmony.work@gmail.com">
     <img src="https://img.shields.io/badge/✉️_Email_Me-pisalmony.work@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/pisal_mony">
+  <a href="https://www.linkedin.com/in/pisal-mony-42b244415">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/Status-Available%20for%20Work-2ea44f?style=for-the-badge" alt="Available for work" />
@@ -27,7 +27,7 @@
 - **Engineering Student** with a passion for software craftsmanship
 -  Specializing in **Frontend & Full Stack Web Development**
 -  Focused on creating modern, fluid user experiences with clean code architecture
--  Check out my interactive portfolio at **[jvke-dev.vercel.app](https://jvke-dev.vercel.app/)**
+-  Check out my interactive portfolio at **[mpdev-portfolio-smoky.vercel.app](https://mpdev-portfolio-smoky.vercel.app)**
 
 ---
 
@@ -47,8 +47,8 @@
 
 #### **Backend & Databases**
 <p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  //<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  //<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -62,8 +62,8 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+  //<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  //<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
 </p>
 
 ---
@@ -71,7 +71,7 @@
 ###  Connect With Me
 
 -  **Portfolio Website:** [jvke-dev.vercel.app]([https://jvke-dev.vercel.app](https://mpdev-portfolio-smoky.vercel.app)
-//-  **LinkedIn:** [linkedin.com/in/jvke](https://linkedin.com/in/jvke)
+//-  **LinkedIn:** [linkedin.com/in/pisal-mony-42b244415](https://www.linkedin.com/in/pisal-mony-42b244415)
 -  **GitHub:** [@mpdev-work](https://github.com/mpdev-work)
 -  **Email:** [pisalmony.work@gmail.com](mailto:pisalmony.work@gmail.com)
 
