@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://mpdev-portfolio-smoky.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-mpdev--portfolio--smoky.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+  <a href="https://www.mpdevs.site">
+    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-mpdevs.site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
   <a href="mailto:pisalmony.work@gmail.com">
     <img src="https://img.shields.io/badge/✉️_Email_Me-pisalmony.work@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -66,7 +66,7 @@
 
 ###  Connect With Me
 
--  **Portfolio Website:** [jvke-dev.vercel.app]([https://jvke-dev.vercel.app](https://mpdev-portfolio-smoky.vercel.app)
+-  **Portfolio Website:** [https://www.mpdevs.site]([https://www.mpdevs.site](https://www.mpdevs.site)
 -  **LinkedIn:** [linkedin.com/in/pisal-mony-42b244415](https://www.linkedin.com/in/pisal-mony-42b244415)
 -  **GitHub:** [@mpdev-work](https://github.com/mpdev-work)
 -  **Email:** [pisalmony.work@gmail.com](mailto:pisalmony.work@gmail.com)
