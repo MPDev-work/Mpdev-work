@@ -70,8 +70,8 @@
 
 ###  Connect With Me
 
--  **Portfolio Website:** [jvke-dev.vercel.app](https://jvke-dev.vercel.app/)
--  **LinkedIn:** [linkedin.com/in/jvke](https://linkedin.com/in/jvke)
+-  **Portfolio Website:** [jvke-dev.vercel.app]([https://jvke-dev.vercel.app](https://mpdev-portfolio-smoky.vercel.app)
+//-  **LinkedIn:** [linkedin.com/in/jvke](https://linkedin.com/in/jvke)
 -  **GitHub:** [@mpdev-work](https://github.com/mpdev-work)
 -  **Email:** [pisalmony.work@gmail.com](mailto:pisalmony.work@gmail.com)
 
