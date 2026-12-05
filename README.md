@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jvke-dev.vercel.app/">
+  <a href="https://mpdev-portfolio-smoky.vercel.app">
     <img src="https://img.shields.io/badge/🌐_Live_Portfolio-jvke--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
   <a href="mailto:pisalmony.work@gmail.com">
